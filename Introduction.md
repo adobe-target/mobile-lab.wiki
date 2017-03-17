@@ -3,6 +3,7 @@
 ## Instructors
 
 Ram Parthasarathy, Product Manager – Adobe Target, parthasa@adobe.com 
+
 Kollin Killian , Sr Business Consultant, killian@adobe.com
 
 ## Introduction 
