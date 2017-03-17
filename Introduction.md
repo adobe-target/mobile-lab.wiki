@@ -20,8 +20,8 @@ In this lab, you will learn how to optimize and personalize your native mobile a
 
 ### Guidance
 
-If you are in Level 1, you should aim to complete all the basic lessons. 
-If you are in Level 2, you should aim to complete all the basic and intermediate lessons 
-If you are in Level 3, you should aim to complete all the basic, intermediate lessons and 1 or more advanced lessons
+* If you are in Level 1, you should aim to complete all the basic lessons. 
+* If you are in Level 2, you should aim to complete all the basic and intermediate lessons 
+* If you are in Level 3, you should aim to complete all the basic, intermediate lessons and 1 or more advanced lessons
 
  
