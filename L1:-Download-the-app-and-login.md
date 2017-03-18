@@ -25,5 +25,21 @@ Congrats! You now just ran the demo iOS app in an iPhone 7 simulator. The app ru
 
 ![mobile-l1-build-app](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l1-windowscale.png)
 
+### STEP 4 : Login to the marketing cloud
+
+Open Chrome and go to https://adobetargetmobile.marketing.adobe.com and click on 'Sign in with Adobe ID'
+
+Type the username and password provide on the sheet. Click on the 'Target' card. You will now be taken to the Target user interface. 
+
+![mobile-l1-select-target](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l1-select-target.png)
+
+### If you have the demo app running in the simulator and you are logged in, congrats! You are all set to begin working on your lab objectives.
+
+
+
+
+
+
+
 
 
