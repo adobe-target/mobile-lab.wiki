@@ -44,7 +44,7 @@ You will have four windows open during this lab. Here is a recommended approach 
 * Window 1 : This wiki which contains your lab workbook. Keep this window always open on the left so that it is easy to refer and navigate. 
 * Window 2 : Adobe Marketing Cloud UI from Step 4. Have this open in a seperate window as we will be opening new tabs to other marketing cloud solutions. 
 * Window 3 : Xcode
-* Window 4 : Simulator. You can keep this as a overlay on top of the xcode window.
+* Window 4 : Simulator. You can keep this as a overlay on top of the xcode window or have it minimized.
 
 
 
