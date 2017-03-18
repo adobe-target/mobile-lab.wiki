@@ -14,7 +14,36 @@ We are going to create a test where we will show 3 different coupon codes and se
 
 ![mobile-l3-navigate](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-navigate.png)
 
-1b. Scroll down to the method with the name - (void)ABActivity. The code to create a Target Location is already in place. This snippet makes a call to the Target server and gets the content for that particular location.
+1b. Scroll down to the method with the name - (void)ABActivity. The code to create a Target Location is already in place. This snippet makes a call to the Target server and gets the content for that particular location. All you have to do is uncomment the code. 
+
+* Go to line #28 and delete "/*".
+* Go to line #47 and delete "*/".
+
+Your method should now look as below
+
+`- (void)ABActivity
+{
+    
+    // Here 'a1-mobile-ab' is the name of the location. This will show up in the content
+    // location dropdown in the Target UI.
+
+    // Replace a1 with your unique user number.
+    
+    ADBTargetLocationRequest* locationRequest = [ADBMobile targetCreateRequestWithName:@"a1-mobile-ab"
+                                                                        defaultContent:@"Hello there!"
+                                                                            parameters:nil];
+    
+    [ADBMobile targetLoadRequest:locationRequest callback:^(NSString *content){
+        NSLog(@"⚡️Response from Target --- %@ ⚡️", content);
+        
+        // It is typically a bad practice to run on the main thread! This is just for the sample app.
+        // In your production app, get this content asyncronously before the view is rendered so that the end
+        // user won't see a flicker when new content is inserted or replaced.
+        [self performSelectorOnMainThread:@selector(ABActivityChanges:) withObject:content waitUntilDone:NO];
+        
+    }];
+    
+}`
 
 
 
