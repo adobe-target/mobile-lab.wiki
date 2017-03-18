@@ -37,7 +37,7 @@ Click on the 'Target' card. You will now be taken to the Target user interface.
 
 **If you have the demo app running in the simulator and you are logged in, congrats! You are all set to begin working on your lab objectives.**
 
-###STEP 5 : Organize your windows and tabs
+### STEP 5 : Organize your windows and tabs
 
 You will have four windows open during this lab. Here is a recommended approach but feel free to organize your windows based on what you find convenient. 
 
