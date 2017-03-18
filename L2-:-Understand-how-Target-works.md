@@ -10,7 +10,7 @@ Target Location is also referred to as an mbox. It is an identified location in 
 
 **Success Metric** is an action performed by the user that identifies if a specific activity was successful (eg: signing up, making a purchase, booking a ticket etc). A success of an activity can be measured in Adobe Target or in Adobe Analytics using Analytics for Target(A4T). We will learn more about this after we create our first A/B test. 
 
-![mobile-l2--target-location](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l2--target-location.png)
+![mobile-l2-target-location](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l2-target-location.png)
 
 In this image,
 
