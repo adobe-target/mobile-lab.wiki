@@ -1,6 +1,6 @@
-| Level               | Beginner |
+|Level| Beginner |
 |---| --- |
-| **Suggested Time**  | **10 mins**  |
+|**Time**|**10 mins**|
 
 
 ### STEP 1:  Download the app
