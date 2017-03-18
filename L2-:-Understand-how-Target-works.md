@@ -20,10 +20,12 @@ Success Metric is the action performed by the user where the user taps the regis
 
 ### Step 2 : Mobile SDK and configuration
 
-The Adobe iOS 4.x SDK lets you measure native Apple iPhone and iPad applications, deliver targeted content within your apps, and leverage and collect audience data through Audience Manager. The v4.13.4 of this SDK is already installed in the app that you downloaded. 
+The Adobe iOS 4.x SDK lets you measure native Apple iPhone and iPad applications, deliver targeted content within your apps, and leverage and collect audience data through Audience Manager. The iOS v4.13.4 of this SDK is already installed in the app that you downloaded. 
 
 ![mobile-l2-mobile-sdk](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l2-mobile-sdk.png)
 
 ### Step 3 : Target calls from the SDK
+
+The SDK fires calls to your Target account to deliver the right content to the right user. A configuration file in the SDK determines how the calls from your user's app are routed. The calls reach the nearest server on Target's global edge network and Target returns the optimized content all within a fraction of a second. 
 
 ![mobile-l2-how-target-works](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l2-how-target-works.png)
