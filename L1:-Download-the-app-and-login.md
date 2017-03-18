@@ -1,3 +1,7 @@
+| Level | Beginner |
+| Suggested Time  | 10 mins  |
+
+
 ### STEP 1:  Download the app
 Open the URL https://github.com/adobe-target/mobile-lab (also bookmarked in the browser) in a new tab. Click on 'Clone or Download' and then on ‘Download ZIP’.
 
