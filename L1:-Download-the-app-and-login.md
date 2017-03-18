@@ -35,9 +35,9 @@ Click on the 'Target' card. You will now be taken to the Target user interface.
 
 ![mobile-l1-select-target-card](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l1-select-target-card.png)
 
-### If you have the demo app running in the simulator and you are logged in, congrats! You are all set to begin working on your lab objectives.
+**If you have the demo app running in the simulator and you are logged in, congrats! You are all set to begin working on your lab objectives.**
 
-#STEP 5 : Organize your windows and tabs
+###STEP 5 : Organize your windows and tabs
 
 You will have four windows open during this lab. Here is a recommended approach but feel free to organize your windows based on what you find convenient. 
 
