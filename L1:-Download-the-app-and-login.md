@@ -31,7 +31,7 @@ Open https://adobetargetmobile.marketing.adobe.com in a new tab or window. Click
 
 Type the username and password provide on the sheet. Click on the 'Target' card. You will now be taken to the Target user interface. 
 
-![mobile-l1-select-target](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l1-select-target.png)
+![mobile-l1-select-target-card](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l1-select-target-card.png)
 
 ### If you have the demo app running in the simulator and you are logged in, congrats! You are all set to begin working on your lab objectives.
 
