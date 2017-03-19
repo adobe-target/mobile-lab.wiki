@@ -83,7 +83,7 @@ Your method should now look as below
 
 3f. Click on the small arrow after 'Default Content' and select 'Change Offer'. This will open a dialog. 
 
-![mobile-l3-change-offer](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-change-offer.png)
+![mobile-l3-change-offer](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-change-the-offer.png)
 
 3g. Give a meaningful name for this experience (eg: 5OFF) so that it is easy to review. 
 
