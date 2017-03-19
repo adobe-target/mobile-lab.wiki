@@ -18,7 +18,7 @@ Make sure you know your unique user number. Your unique user number is on the pa
 
 ![mobile-l3-navigate](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-navigate.png)
 
-2b. Scroll down to the method with the name - (void)ABActivity. The code to create a Target Location is already in place. This snippet makes a call to the Target server and gets the content for that particular location. All you have to do is uncomment the code. 
+2b. Scroll down to the method with the name - (void)ABActivity. The code to create a Target Location is already in place. This snippet makes a call to the Target server and gets the content for that particular location. **All you have to do is uncomment the code.**
 
 * Go to line #28 and delete "/*".
 * Go to line #47 and delete "*/".
@@ -51,11 +51,11 @@ Your method should now look as below
 }
 ```
 
-2c. Here `a1-mobile-ab` is the name of the target location. Replace a1 with your unique user name. 
+2c. Here `a1-mobile-ab` is the name of the target location. **Replace a1 with your unique user name.** 
 
 ![mobile-l3-replace-user-number](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-replace-user-number.png)
 
-2d. Hit Cmd + S to save the file.
+2d. Hit **Cmd + S** to save the file.
 
 
 ### Step 3 : Create your A/B test in the Target UI
