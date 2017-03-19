@@ -23,9 +23,9 @@ This will open the Target UI in a new tab.
 
 2a. Navigate to the Target Activities report
 
-![mobile-l4-analytics-nav](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l4-select-analytics-nav.png)
+![mobile-l4-analytics-nav](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l4-analytics-nav.png)
 
-2b. Review your test results. You might not see the A/B test which you just created. It takes up to 45 mins for your test results to start showing up in the Analytics UI. Select a different test (eg: Master - Mobile - AB Test) and see the test results. 
+2b. You might not see the A/B test which you just created. It takes up to 45 mins for your test results to start showing up in the Analytics UI. Select a different test (eg: Master - Mobile - AB Test) and see the test results. 
 
 ![mobile-l4-a4t-results](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l4-a4t-results.png)
 
