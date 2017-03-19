@@ -26,5 +26,5 @@ After you delete line #29 and #53, your method should look like this
 
 1c. Here `a1-mobile-xt` is the name of the target location. Replace a1 with your unique user number. Use the same user number you used for the AB activity. 
 
-![mobile-l5-change-usernumber](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l5-change-usernumber.png)
+![mobile-l5-replace-user-number](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l5-replace-user-number.png)
 
