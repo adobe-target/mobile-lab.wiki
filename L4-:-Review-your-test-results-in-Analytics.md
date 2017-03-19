@@ -33,7 +33,7 @@ This will open the Target UI in a new tab.
 
 ****
 ![](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/icon-warning.png) 
-Since this report suite data is just collecting data from the demo app, it might not be meaningful. The goal of this task is for you to understand how to review your test results in Adobe Analytics.
+Since this report suite data is just collecting data from the demo app, it might not be meaningful. The objective  of this lesson is for you to understand how to review your test results in Adobe Analytics.
 ****
   
 
