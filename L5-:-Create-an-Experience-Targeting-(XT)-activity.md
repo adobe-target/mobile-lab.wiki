@@ -21,7 +21,7 @@ Imagine you have a travel app where your users can be in one of the three member
 
 After you delete line #29 and #53, your method should look like this
 
-![mobile-l5-uncomment](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l5-uncomment.png)
+![mobile-l5-uncommen-method](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l5-uncomment-method.png)
 
 
 1c. Here `a1-mobile-xt` is the name of the target location. Replace a1 with your unique user number. Use the same user number you used for the AB activity. 
