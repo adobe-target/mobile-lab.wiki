@@ -51,7 +51,7 @@ Your method should now look as below
 }
 ```
 
-2c. Here `a1-mobile-ab` is the name of the target location. **Replace a1 with your unique user name.** 
+2c. Here `a1-mobile-ab` is the name of the target location. **Replace a1 with your unique user number.** 
 
 ![mobile-l3-replace-user-number](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-replace-user-number.png)
 
