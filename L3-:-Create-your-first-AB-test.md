@@ -23,33 +23,9 @@ Make sure you know your unique user number. Your unique user number is on the pa
 * Go to line #28 and delete "/*".
 * Go to line #47 and delete "*/".
 
-Your method should now look as below
+After you delete line #28 and #47, your method should look like this
 
-```Objective-C
-- (void)ABActivity
-{
-    
-    // Here 'a1-mobile-ab' is the name of the location. This will show up in the content
-    // location dropdown in the Target UI.
-
-    // Replace a1 with your unique user number.
-    
-    ADBTargetLocationRequest* locationRequest = [ADBMobile targetCreateRequestWithName:@"a1-mobile-ab"
-                                                                        defaultContent:@"Hello there!"
-                                                                            parameters:nil];
-    
-    [ADBMobile targetLoadRequest:locationRequest callback:^(NSString *content){
-        NSLog(@"⚡️Response from Target --- %@ ⚡️", content);
-        
-        // It is typically a bad practice to run on the main thread! This is just for the sample app.
-        // In your production app, get this content asyncronously before the view is rendered so that the end
-        // user won't see a flicker when new content is inserted or replaced.
-        [self performSelectorOnMainThread:@selector(ABActivityChanges:) withObject:content waitUntilDone:NO];
-        
-    }];
-    
-}
-```
+![mobile-l3-uncommen-method](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-uncomment-method.png)
 
 2c. Here `a1-mobile-ab` is the name of the target location. **Replace a1 with your unique user number.** 
 
