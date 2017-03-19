@@ -6,7 +6,7 @@ Experience Targeting (XT) is valuable for defining rules that target a specific 
 
 Imagine you have a travel app where your users can be in one of the three membership levels - Silver, Gold and Sapphire. We will now create an XT activity to show different experiences to users in different member levels. 
 
-![mobile-l5-story](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l5-story.png)
+![mobile-l5-xt-story](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l5-xt-story.png)
 
 ### Step 1 :  Create your Target location for this activity
 
