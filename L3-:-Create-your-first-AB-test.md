@@ -113,7 +113,7 @@ Your method should now look as below
 
 4a. Go to Xcode and press the play button. 
 
-4b. Target will now randomly assign you into one of the three test experiences. Tada! You've successfully created your first AB test. I got the $10OFF coupon. What did you get?
+4b. Target will now randomly assign you into one of the three test experiences. Tada! You've successfully created your first AB test. I got the 10OFF coupon. What did you get?
 
 ![mobile-l3-review-test](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-review-test.png)
 
