@@ -63,13 +63,14 @@ Your method should now look as below
 
 3b. Click the blue 'Create Activity' button and then select A/B Test
 
-![mobile-l3-create-ab](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-replace-create-ab.png)
+![mobile-l3-create-ab](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-create-ab.png)
 
 3c. Select the 'Form' option and click Next
+
 ![mobile-l3-select-form](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-select-form.png)
 
 3d. Rename your activity. Prefix your activity with your user number followed by L4206. (Eg: K7-L4206 AB Test). ** Since all participants are using the same account, it is very important to add the prefix (Eg : K7-L4206) to all your activities**
 
-![mobile-l3-rename-activity](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-rename-activit.png)
+![mobile-l3-rename-activity](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-rename-activity.png)
 
 3e. 
