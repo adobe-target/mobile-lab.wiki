@@ -19,32 +19,10 @@ Imagine you have a travel app where your users can be in one of the three member
 * Go to line #29 and delete "/*".
 * Go to line #53 and delete "*/".
 
-```Objective-C
-    // Assign a random member level and reset user
-    NSArray *levels = [NSArray arrayWithObjects: @"silver", @"gold", @"sapphire", nil];
-    NSString *randomLevel = [levels objectAtIndex:arc4random()%[levels count]];
-    NSLog(@"Your member level is %@", randomLevel);
-    [ADBMobile targetClearCookies];
-    
-    // Set the member level as a mbox parameter
-    NSDictionary *targetParams = [[NSDictionary alloc] initWithObjectsAndKeys:
-                                  randomLevel, @"memberLevel",
-                                  nil];
-    
-     // Here 'a1-mobile-xt' is the name of the location. This will show up in the content
-     // location dropdown in the UI.
+After you delete line #29 and #53, your method should look like this
 
-    // Replace a1 with your unique user number.
+![mobile-l5-uncomment](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l5-uncomment.png)
 
-     ADBTargetLocationRequest* locationRequest = [ADBMobile targetCreateRequestWithName:@"a1-mobile-xt"
-                                                                        defaultContent:@"Hello there!"
-                                                                            parameters:targetParams];
-    
-    [ADBMobile targetLoadRequest:locationRequest callback:^(NSString *content){
-        [self performSelectorOnMainThread:@selector(XTActivityChanges:) withObject:content waitUntilDone:NO];
-    }];
-
-```
 
 1c. Here `a1-mobile-xt` is the name of the target location. Replace a1 with your unique user number. Use the same user number you used for the AB activity. 
 
