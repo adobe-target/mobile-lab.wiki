@@ -69,8 +69,53 @@ Your method should now look as below
 
 ![mobile-l3-select-form](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-select-form.png)
 
-3d. Rename your activity. Prefix your activity with your user number followed by L4206. (Eg: K7-L4206 AB Test). ** Since all participants are using the same account, it is very important to add the prefix (Eg : K7-L4206) to all your activities**
+3d. Rename your activity. Prefix your activity with your user number followed by L4206. (Eg: K7-L4206 AB Test). 
+
+****
+![](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/icon-warning.png) Since all the participants are sharing the same account, it is very important to add the prefix (Eg: K7-L4206) to all your activities
+****
 
 ![mobile-l3-rename-activity](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-rename-activity.png)
 
-3e. 
+3e. Select or type your location in the box. If your location isn't showing up in the dropdown, that is alright. 
+
+![mobile-l3-type-location](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-type-location.png)
+
+3f. Click on the small arrow after 'Default Content' and select 'Change Offer'. This will open a dialog. 
+
+![mobile-l3-change-offer](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-change-offer.png)
+
+3g. Give a meaningful name for this experience (eg: 5OFF) so that it is easy to review. 
+
+![mobile-l3-rename-experience](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-rename-experience.png)
+
+3h. Click on 'Add Experience' and repeat steps 3f and 3g to add your 10FF and SHIPFREE experiences. After you complete this step, your screen should look like this
+
+![mobile-l3-rename-experience](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-add-all-experiences.png)
+
+3i. Click 'Next' and review your test setup. 
+
+![mobile-l3-review-target-screen](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-review-target-screen.png)
+
+3j. Click 'Next' to go to the Goal & Settings screen. On this screen, select 'Adobe Analytics' as your reporting source, 'adobetargetmobileiosdemo' as your report suite
+
+![mobile-l3-review-target-screen](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-select-reporting.png)
+
+3k. Under 'Goal Metric', select 'Use an Analytics metric' and then select 'Orders' from the dropdown
+
+![mobile-l3-review-target-screen](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-select-success-metric.png)
+
+3l. Click 'Save' and wait a few seconds for the activity to sync. Once it syncs, click on Activate
+
+![mobile-l3-activate](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-activate.png)
+
+### Step 4 : Verify your AB Test
+
+4a. Go to Xcode and press the play button. 
+
+4b. Target will now randomly assign you into one of the three test experiences. Tada! You've successfully created your first AB test. 
+
+
+
+
+
