@@ -78,9 +78,9 @@ After you delete line #29 and #53, your method should look like this
 
 ### Step 3:  Verify your Experience Targeting Activity
 
-4a. Go to Xcode and press the play button.
+3a. Go to Xcode and press the play button.
 
-4b. Target will now randomly assign you into one of the three member experiences. Tada! You've successfully created your experience targeting activity. This demo app randomizes your member level. So you might see a different experience when you come back.
+3b. Target will now randomly assign you into one of the three member experiences. Tada! You've successfully created your experience targeting activity. This demo app randomizes your member level. So you might see a different experience when you come back.
 
 
 
