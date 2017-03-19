@@ -38,7 +38,7 @@ After you delete line #29 and #53, your method should look like this
 
 2c. Select the 'Form' option and click Next. 
 
-![mobile-l5-select-form](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l5-create-select-form.png)
+![mobile-l5-select-form](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l5-select-form.png)
 
 2d. Rename your activity. Prefix your activity with your user number followed by L4206. (Eg: K7-L4206 XT). Select or type your location (eg: k7-mobile-xt) in the box. If your location isn't showing up in the dropdown, that is alright. 
 
@@ -55,6 +55,36 @@ After you delete line #29 and #53, your method should look like this
 2f. In the audience library, type 'silver' in the search box. Select the 'L4206 - Silver Member' audience and click 'Save'. 
 
 ![mobile-l5-rename-select-audience](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l5-select-audience.png)
+
+2g. Click the small arrow after 'Default Content' and select 'Change Image Offer'. This will open the Offer Library. 
+
+![mobile-l5-rename-select-audience](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l5-change-image.png)
+
+2h. Click on 'Add Experience Targeting', repeat the previous 2 steps and similarly add your Gold and Sapphire audiences and image offers.  After you complete this step, your screen should look like this
+
+![mobile-l5-create-review](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l5-create-review.png)
+
+2i. Click on 'Next' and you will be taken to the 'Target' step of the workflow. Your screen should look like this. 
+
+![mobile-l5-target-review](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l5-target-review.png)
+
+2j. Click 'Next' to go to the Goal & Settings screen. On this screen, select 'Adobe Analytics' as your reporting source, 'adobetargetmobileiosdemo' as your report suite and visits as the success metric. 
+
+![mobile-l5-reporting](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l5-reporting.png)
+
+2k. Click on 'Next', wait a few seconds for the activity to sync. Then click 'Activate'
+
+![mobile-l5-activate](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l5-activate.png)
+
+### Step 3:  Verify your Experience Targeting Activity
+
+4a. Go to Xcode and press the play button.
+
+4b. Target will now randomly assign you into one of the three member experiences. Tada! You've successfully created your experience targeting activity. This demo app randomizes your member level. So you might see a different experience when you come back.
+
+
+
+
 
 
 
