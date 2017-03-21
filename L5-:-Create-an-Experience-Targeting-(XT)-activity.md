@@ -60,6 +60,10 @@ After you delete line #29 and #53, your method should look like this
 
 ![mobile-l5-rename-select-audience](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l5-change-image.png)
 
+2g1. Select the silver member offer from the library
+
+![mobile-l5-rename-select-audience](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l5-select-offer.png)
+
 2h. Click on 'Add Experience Targeting', repeat the previous 2 steps and similarly add your Gold and Sapphire audiences and image offers.  After you complete this step, your screen should look like this
 
 ![mobile-l5-create-review](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l5-create-review.png)
