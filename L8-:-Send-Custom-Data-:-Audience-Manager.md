@@ -4,11 +4,11 @@ However, the code changes necessary to account for that forwarding were configur
 Exercise #1 when you configured your SDK. For informational purposes it's important to note
 that the following settings in the JSON config are for AAM.
 
-"audienceManager": {
-"server": "ags179.demdex.com",
-"analyticsForwardingEnabled": true,
-"timeout": 5
-},
+    "audienceManager": {
+    "server": "ags179.demdex.com",
+    "analyticsForwardingEnabled": true,
+    "timeout": 5
+    },
 
 With server-side forwarding enabled, it is possible to create a couple of traits and segments
 without any further implementation.
