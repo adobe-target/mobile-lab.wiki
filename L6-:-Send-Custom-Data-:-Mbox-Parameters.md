@@ -61,7 +61,7 @@ Experience B :
 Build the app, go to custom data > mbox parameters. Did you see what you expected?
 If you set qualified for that audience, you should now be in the A/B test and see one of the two experiences. 
 
-### Step 6 : Bonus step : Add a life cycle metric to your activity. 
+### Step 6 : Bonus step : Add a life cycle metric based audience to your activity. 
 
 Did you notice all the lifecycle parameters in the Target call. You can use any of those to build your audience. Some examples
 
