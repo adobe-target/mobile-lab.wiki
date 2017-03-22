@@ -12,16 +12,50 @@ Some of these data points are temporal and might be applicable only during the c
 
 2b. On line #38, replace the a1 in the target location with your unique user number. eg: If you number is k1, change it to k1-mobile-mboxparams. 
 
-2c. mboxParamaters should be passed as a dictionary to the Target call. On line #33 and #34, there are two key-value pairs (@"business", @"currentCategory", @"yes", @"isloggedin") in the dictionary named targetParams. This dictionary is passed along with the target call. 
+2c. mboxParamaters should be passed as a dictionary to the Target call. On line #33 and #34, there are two key-value pairs (@"business", @"currentCategory", @"yes", @"isloggedin") in the dictionary named targetParams. This dictionary is passed along with the target call. Feel free to add any additional key-value pairs to that dictionary. 
+
+![mobile-a6-mbox-params](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-a6-mbox-params.png)
 
 2d. This step is just to verify and understand how the mbox parameters are attached to the Target call. Build the app and open the open the debug console(**⇧ ⌘ Y** (Shift + Command + Y)) if it is not already open. In your app, go to Customdata > mbox parameters. In the debug console you will see a call to Target like this
 
+![mobile-a6-mbox-response](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-a6-mbox-response.png)
  
+### Step 3: Build your audience
 
+3a. Go to the audiences tab in the Target UI
 
+3b. We are going to build audiences using the mbox parameters that you just set. Click the Create Audience button, give a name for your audience and select 'Custom'
 
+![mobile-a6-mbox-response](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-a6-mbox-response.png)
 
-We will use these two mbox params to build our audience. 
+3c. Click 'Add Rule' and select
+- Your mbox name (eg: k7-mobile-mboxparams)
+- Your mbox parameter name (eg: currentCategory)
+- Operator (In this case, "equals")
+- Value (Eg: business or fashion). This should match what you sent in the app if you want to qualify for this audience. 
 
+A couple of examples
+
+![mobile-l6-current-category-1](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l6-current-category-1.png)
+
+![mobile-l6-current-category-2](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l6-current-category-2.png)
+
+### Step 4: Create an AB test and add this audience
+
+Let's create an AB test and add this audience in the step 2 of the creation workflow. Refer to L3 if you want a step by step guidance. 
+
+**Create** - Select the mbox and for your experiences, select 'HTML offer' and add these two URLs
+
+Experience A : 
+Experience B : 
+
+**Target** - Add the experience you just created 
+
+**Goal & Settings** - Select Analytics as a reporting source and select a random metric. 
+
+### Step 5 : Build the app and view your experience
+
+Build the app, go to custom data > mbox parameters. Did you see what you expected?
+If you set qualified for that audience, you should now be in the A/B test and see one of the two experiences. 
 
 
