@@ -46,8 +46,8 @@ Let's create an AB test and add this audience in the step 2 of the creation work
 
 **Create** - Select the mbox and for your experiences, select 'HTML offer' and add these two URLs
 
-Experience A : 
-Experience B : 
+* Experience A : https://dummyimage.com/375x100/F7DC6F/fff.png&text=fashion
+* Experience B : https://dummyimage.com/375x100/EB984E/fff.png&text=fashion
 
 **Target** - Add the audience you just created. 
 
