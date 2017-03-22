@@ -77,7 +77,7 @@ After you delete line #28 and #47, your method should look like this
 
 Select Viewed an mbox > conversion > order-complete
 
-![mobile-l3-review-target-reporting](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-review-target-reporting.png)
+![mobile-a1-review-target-reporting](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-a1-review-target-reporting.png)
 
 In this lab exercise, we are using Target as a reporting source. You have the option to use Analytics as a reporting source and choose one of your analytics metrics as your goal. While we won't be doing that in this lab, we will review the set up process and the results in Analytics in one of the subsequent exercises. 
 
