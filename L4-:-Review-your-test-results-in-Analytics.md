@@ -7,7 +7,8 @@ Adobe "Analytics for Target" (A4T) is a cross-solution integration that lets you
 
 ### Step 1 : Open Reports and Analytics in the Adobe Analytics UI. 
 
-1a. Go to https://adobetargetmobile.marketing.adobe.com/content/mac/adobetargetmobile/target/activities.html. 
+1a. **Open this link in an incognito window and login again**. 
+https://adobetargetmobile.marketing.adobe.com/content/mac/adobetargetmobile/target/activities.html. 
 
 This will open the Target UI in a new tab. 
 
