@@ -26,7 +26,7 @@ Some of these data points are temporal and might be applicable only during the c
 
 3b. We are going to build audiences using the mbox parameters that you just set. Click the Create Audience button, give a name for your audience and select 'Custom'
 
-![mobile-a6-mbox-response](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-a6-mbox-response.png)
+![mobile-a6-create-audience](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-a6-create-audience.png)
 
 3c. Click 'Add Rule' and select
 - Your mbox name (eg: k7-mobile-mboxparams)
