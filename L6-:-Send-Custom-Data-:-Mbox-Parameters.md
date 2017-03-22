@@ -49,7 +49,10 @@ Let's create an AB test and add this audience in the step 2 of the creation work
 Experience A : 
 Experience B : 
 
-**Target** - Add the experience you just created 
+**Target** - Add the audience you just created. 
+
+
+![mobile-l6-change-audience](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l6-change-audience.png)
 
 **Goal & Settings** - Select Analytics as a reporting source and select a random metric. 
 
