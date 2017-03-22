@@ -1,4 +1,4 @@
-Step 1: What are profile parameters 
+### Step 1: What are profile parameters 
 
 Profile parameters are stored in the visitor profile store and are persistent across sessions and channels. Profile parameters 
 
