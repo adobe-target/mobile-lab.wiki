@@ -13,7 +13,7 @@ Any key that has a prefix profile followed by a period/dot (eg: profile.totalSpe
 
 In ProfileParamsViewController.h, we are setting profile parameters and we will use that to show different experiences. 
 
-If you are a Game of Thrones fan, set the last name of popular characters from the show on profile.lastname and you will see the banners on the screen. 
+If you are a Game of Thrones fan, set the last name of popular characters from the show on profile.lastname and use the images from the GOT folder to see the banners on the screen. 
 
 If you are a NBA fan, set the last name of top players this season, you will see the team logos on the screen. 
 
