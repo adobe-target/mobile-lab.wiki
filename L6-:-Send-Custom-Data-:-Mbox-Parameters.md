@@ -54,7 +54,7 @@ Experience B :
 
 ![mobile-l6-change-audience](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l6-change-audience.png)
 
-**Goal & Settings** - Select Analytics as a reporting source and select a random metric. 
+**Goal & Settings** - Select Adobe Target as a reporting source and select a random metric. 
 
 ### Step 5 : Build the app and view your experience
 
