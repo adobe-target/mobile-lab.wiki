@@ -14,7 +14,12 @@ Some of these data points are temporal and might be applicable only during the c
 
 2c. mboxParamaters should be passed as a dictionary to the Target call. On line #33 and #34, there are two key-value pairs (@"business", @"currentCategory", @"yes", @"isloggedin") in the dictionary named targetParams. This dictionary is passed along with the target call. 
 
-2d. Build the app and open the open the debug console(**⇧ ⌘ Y** (Shift + Command + Y) if it is not already open. 
+2d. This step is just to verify and understand how the mbox parameters are attached to the Target call. Build the app and open the open the debug console(**⇧ ⌘ Y** (Shift + Command + Y)) if it is not already open. In your app, go to Customdata > mbox parameters. In the debug console you will see a call to Target like this
+
+ 
+
+
+
 
 We will use these two mbox params to build our audience. 
 
