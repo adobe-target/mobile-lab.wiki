@@ -25,9 +25,10 @@ This is a randomizer which assigns you into a house on profile.house and profile
 
 4b. We are going to build audiences using the profile parameters that you just set. Click the Create Audience button, give a name for your audience and select 'Visitor Profile'. 
 
-(https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l6-profile-audience-1.png)
+![mobile-audience-1](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l6-profile-audience-1.png)
 
-(https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l6-profile-audience-2.png)
+![mobile-audience-2](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l6-profile-audience-2.png)
+
 
 4c. Use the copy audience option to easily duplicate and build your other audiences. 
 
