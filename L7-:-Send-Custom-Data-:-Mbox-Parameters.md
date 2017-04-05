@@ -65,9 +65,9 @@ If you set qualified for that audience, you should now be in the A/B test and se
 
 Did you notice all the lifecycle parameters in the Target call. You can use any of those to build your audience. Some examples
 
-a.Launches - How many times has the user launched the app
-a.OSVersion - What version of iOS is the user currently on. You can use this if you want to show content to users on certain older versions. 
-a.HourOfDay, a.DayOfWeek - If you want to show an experience only during certain hours of the day. 
+* a.Launches - How many times has the user launched the app
+* a.OSVersion - What version of iOS is the user currently on. You can use this if you want to show content to users on certain older versions. 
+* a.HourOfDay, a.DayOfWeek - If you want to show an experience only during certain hours of the day. 
 
 Try creating an audience based on a.DayOfWeek (Sunday is 1, Monday is 2 and so on) and qualify yourself. You can add this audience to the test you just created. 
 
