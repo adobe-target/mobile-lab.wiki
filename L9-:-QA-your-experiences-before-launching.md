@@ -1,7 +1,6 @@
 It is important to verify that all your experiences look right on all the devices that you care about. In order to do that you will have to force the device/user-id that you have to the experience that you want to see. There are multiple ways to accomplish. 
 
 ## Using QA Audiences and Profile Update API
-Use this method if you have access only to the app on a device. If you have to set up automation scripts for QA, this is an appropriate way to do it. 
 
 You need to know the tntId/mboxPC or the thirdPartyId of the device where you want to QA. 
 
