@@ -37,7 +37,7 @@ Using the profile parameter that you just set, create an audience. It might take
 
 #### 5. Create your QA Experience Targeting Activity
 
-Create an Experience Targeting activity using the audiences that you just created. Make sure you use the same experience/offers that you have in your production activity. 
+Create an Experience Targeting activity using the audiences that you just created. **Make sure you use the same experience/offers that you have in your production activity. **
 
 ![QA Activity](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/qa-experience-xt-activity.png)
 
