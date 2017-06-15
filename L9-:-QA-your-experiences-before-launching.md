@@ -33,13 +33,13 @@ Go to the URL in the previous step to see if the profile parameter got updated.
 
 Using the profile parameter that you just set, create an audience. It might take a few mins for this to show up in the 'Visitor Profile' dropdown.
 
-<< Insert Image>>
+![QA Audience](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/qa-experience-create-qa-audience.png)
 
 #### 5. Create your QA Experience Targeting Activity
 
 Create an Experience Targeting activity using the audiences that you just created. Make sure you use the same experience/offers that you have in your production activity. 
 
-<< Insert Image>>
+![QA Activity](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/qa-experience-xt-activity.png)
 
 #### 6. Update the profile and QA your experience on device
 
