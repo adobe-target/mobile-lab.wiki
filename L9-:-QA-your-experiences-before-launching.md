@@ -41,7 +41,7 @@ Create an Experience Targeting activity using the audiences that you just create
 
 << Insert Image>>
 
-### 6. Update the profile and QA your experience on device
+#### 6. Update the profile and QA your experience on device
 
 If you want to enroll in experience C, fire the profile update API with profile.qaExperience = C. Quit the app completely from the background and you should be seeing experience C when the app opens again.
 
