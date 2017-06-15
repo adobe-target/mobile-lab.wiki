@@ -15,7 +15,7 @@ Target provides a profile API with which you can find the profile for a given tn
 Here is an example
 `http://adobetargetmobile.tt.omtrdc.net/rest/v1/profiles/thirdPartyId/your-crm-id-or-uuid?client=adobetargetmobile`
 
-In the example, replace 'adobetargetomobile' and 'your-crm-id-or-uuid' with your Target client code and your thirdPartyId. You can open this URL in a browser, curl or Postman to see the response. It takes a few mins for this API to respond after the first request with a tntId/thirdPartyId is fired. 
+In the example, replace 'adobetargetmobile' and 'your-crm-id-or-uuid' with your Target client code and your thirdPartyId. You can open this URL in a browser, curl or Postman to see the response. It takes a few mins for this API to respond after the first request with a tntId/thirdPartyId is fired. 
 
 #### 3. Add a QA Experience Profile Parameter
 
@@ -38,15 +38,12 @@ Using the profile parameter that you just set, create an audience. It might take
 
 Create an Experience Targeting activity using the audiences that you just created. **Make sure you use the same mbox name and the experience/offers that you have in your production activity.**
 
-If your production activity is live of if you have other activities running on the same mbox, make sure the priority of this activity under goals and settings is the highest.
+If your production activity is live or if you have other activities running on the same mbox, make sure the priority of this activity under goals and settings is the highest.
 
 ![QA Activity](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/qa-experience-xt-activity.png)
 
 #### 6. Update the profile and QA your experience on device
 
-If you want to enroll in experience C, fire the profile update API with profile.qaExperience = C. Quit the app completely from the background and you should be seeing experience C when the app opens again.
-
-
-  
+If you want to enroll in experience C, fire the profile update API with profile.qaExperience = C. Quit the app completely from the background and you should be seeing experience C when the app opens again. 
 
 
