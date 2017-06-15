@@ -36,7 +36,7 @@ Using the profile parameter that you just set, create an audience. It might take
 
 #### 5. Create your QA Experience Targeting Activity
 
-Create an Experience Targeting activity using the audiences that you just created. **Make sure you use the same mbox name and the experience/offers that you have in your production activity. **
+Create an Experience Targeting activity using the audiences that you just created. **Make sure you use the same mbox name and the experience/offers that you have in your production activity.**
 
 If your production activity is live of if you have other activities running on the same mbox, make sure the priority of this activity under goals and settings is the highest.
 
