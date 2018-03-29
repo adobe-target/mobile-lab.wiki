@@ -4,7 +4,7 @@
 
 Experience Targeting (XT) is valuable for defining rules that target a specific experience or content to a particular audience. Several rules can be defined in an activity to deliver different content variations to different audiences.
 
-Imagine you have a travel app where your users can be in one of the four experience types - Canyon, Beach, Mountain, and River. We will now create an XT activity to show different experiences to users in different member levels. 
+Imagine you have a travel app where your users can be in one of the three membership levels - Silver, Gold and Sapphire. We will now create an XT activity to show different experiences to users in different member levels. 
 
 ![mobile-l5-xt-story](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l5-xt-story.png)
 
@@ -40,23 +40,23 @@ After you delete line #29 and #53, your method should look like this
 
 ![mobile-l5-select-form](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l5-select-form.png)
 
-2d. Rename your activity. Prefix your activity with your user number followed by L750. (Eg: K7-L750-XT). Select or type your location (eg: k7-L750-xt) in the box. If your location isn't showing up in the dropdown, that is alright. 
+2d. Rename your activity. Prefix your activity with your user number followed by L4206. (Eg: K7-L4206 XT). Select or type your location (eg: k7-mobile-xt) in the box. If your location isn't showing up in the dropdown, that is alright. 
 
 ![mobile-l5-rename-select-location](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l5-create-xt.png)
 
 ****
-![](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/icon-warning.png) Since all the participants are sharing the same account, it is very important to add the prefix (Eg: #-L750) to all your activities
+![](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/icon-warning.png) Since all the participants are sharing the same account, it is very important to add the prefix (Eg: K7-L4206) to all your activities
 ****
 
 2e. Click on the three small dots and select 'Change Audience'. This will open the Audience library
 
 ![mobile-l5-rename-change-audience](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l5-change-audience.png)
 
-2f. In the audience library, type 'canyon' in the search box. Select the 'L750_XT_Canyon' audience and click 'Save'. 
+2f. In the audience library, type 'silver' in the search box. Select the 'L4206 - Silver Member' audience and click 'Save'. 
 
 ![mobile-l5-rename-select-audience](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l5-select-audience.png)
 
-2g. Click the small arrow after 'Default Content' and select 'Change JSON Offer'. This will open the Offer Library. 
+2g. Click the small arrow after 'Default Content' and select 'Change Image Offer'. This will open the Offer Library. 
 
 ![mobile-l5-rename-select-audience](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l5-change-image.png)
 
@@ -64,7 +64,7 @@ After you delete line #29 and #53, your method should look like this
 
 ![mobile-l5-rename-select-audience](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l5-select-offer.png)
 
-2h. Click on 'Add Experience Targeting', repeat the previous 2 steps and similarly add your "canyon", "beach", "mountain", and "river" audiences and offers.  After you complete this step, your screen should look like this
+2h. Click on 'Add Experience Targeting', repeat the previous 2 steps and similarly add your Gold and Sapphire audiences and image offers.  After you complete this step, your screen should look like this
 
 ![mobile-l5-create-review](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l5-create-review.png)
 
@@ -88,4 +88,4 @@ In this lab exercise, we are using Target as a reporting source. You also have t
 
 3a. Go to Xcode and press the play button.
 
-3b. Target will now randomly assign you into one of the four member experiences. Tada! You've successfully created your experience targeting activity. This demo app randomizes your member level. So you might see a different experience when you come back.
+3b. Target will now randomly assign you into one of the three member experiences. Tada! You've successfully created your experience targeting activity. This demo app randomizes your member level. So you might see a different experience when you come back.
